@@ -1,0 +1,25 @@
+{
+  "bin": {
+    "resume-builder": "src/cli.ts"
+  },
+  "description": "Resume builder and CV generator CLI: turn a JSON resume into print-ready HTML and ATS-friendly plain text, with a completeness check. Zero dependencies.",
+  "keywords": [
+    "resume-builder",
+    "cv-generator",
+    "ats-resume",
+    "resume",
+    "job-application",
+    "cli",
+    "typescript",
+    "bun"
+  ],
+  "license": "MIT",
+  "name": "resume-builder",
+  "scripts": {
+    "demo": "bun run src/cli.ts check examples/sample-resume.json",
+    "start": "bun run src/cli.ts",
+    "test": "bun test"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

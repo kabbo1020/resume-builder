@@ -1,0 +1,79 @@
+{
+  "basics": {
+    "name": "Sarah Mitchell",
+    "title": "Frontend Developer",
+    "email": "sarah.mitchell@example.com",
+    "phone": "+1 555 014 2280",
+    "location": "Austin, TX",
+    "website": "https://example.com/sarah-mitchell",
+    "summary": "Frontend developer with 5 years of experience building fast, accessible web apps with TypeScript and React. I turn messy product ideas into clean interfaces, and I care about measurable results like load time, conversion, and user retention."
+  },
+  "experience": [
+    {
+      "company": "Brightcart",
+      "endDate": "Present",
+      "highlights": [
+        "Led the checkout redesign that raised conversion by 18% across 400k monthly shoppers",
+        "Cut page load time by 42% by code-splitting routes and compressing product images",
+        "Mentored 3 junior developers and introduced code-review checklists used by the whole team"
+      ],
+      "location": "Austin, TX",
+      "role": "Senior Frontend Developer",
+      "startDate": "2022-03"
+    },
+    {
+      "company": "Northwind Studio",
+      "endDate": "2022-02",
+      "highlights": [
+        "Built 25+ marketing sites and dashboards for small-business clients",
+        "Introduced automated accessibility checks, fixing 120+ issues before launch"
+      ],
+      "location": "Remote",
+      "role": "Frontend Developer",
+      "startDate": "2020-01"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S.",
+      "endDate": "2019",
+      "field": "Computer Science",
+      "highlights": [
+        "Graduated with honors",
+        "Senior project: a campus event app used by 2,000 students"
+      ],
+      "school": "University of Texas at Austin",
+      "startDate": "2015"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Accessibility",
+    "Node.js",
+    "Git",
+    "Testing",
+    "Figma"
+  ],
+  "projects": [
+    {
+      "description": "A small web app that turns a grocery list into weekly meal plans.",
+      "highlights": [
+        "Used by 1,500 households",
+        "Works offline with local storage"
+      ],
+      "link": "https://example.com/pantry-planner",
+      "name": "Pantry Planner"
+    }
+  ],
+  "languages": [
+    "English (native)",
+    "Spanish (conversational)"
+  ],
+  "certifications": [
+    "Meta Front-End Developer Professional Certificate (2023)"
+  ]
+}
